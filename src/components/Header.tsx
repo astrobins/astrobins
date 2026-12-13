@@ -1,6 +1,6 @@
 import { useEffect, useState } from 'react';
-import { ArrowUpRight, Menu, X } from 'lucide-react';
-import { INTERNAL_NAV_LINKS, TARGET_URLS } from '../data/astroBinsContent';
+import { ArrowDownRight, Menu, X } from 'lucide-react';
+import { INTERNAL_NAV_LINKS } from '../data/astroBinsContent';
 import { BrandLogo } from './BrandLogo';
 
 export function Header() {
@@ -41,13 +41,11 @@ export function Header() {
 
         <div className="flex items-center gap-3 shrink-0">
           <a
-            href={TARGET_URLS.home}
-            target="_blank"
-            rel="noopener noreferrer"
+            href="#categories"
             className="hidden sm:inline-flex items-center gap-1.5 px-4 py-2.5 text-sm font-semibold text-[#0B2545] bg-[#F5A623] hover:bg-[#E09212] rounded-lg transition-colors whitespace-nowrap shrink-0 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#0B2545]"
           >
             <span>Browse Directory</span>
-            <ArrowUpRight className="w-4 h-4" aria-hidden="true" />
+            <ArrowDownRight className="w-4 h-4" aria-hidden="true" />
           </a>
 
           <button
